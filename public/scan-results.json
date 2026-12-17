@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:08:02.962Z",
+  "generatedAt": "2026-12-17T21:39:05.294Z",
   "results": {
     "1605": {
       "code": "1605",
@@ -11,7 +11,7 @@
       "percentChange": -4.340071343638526,
       "volume": 4044200,
       "isMarketOpen": false,
-      "updatedAt": 1797509279285,
+      "updatedAt": 1797543540890,
       "error": null
     },
     "2229": {
@@ -24,7 +24,7 @@
       "percentChange": -1.2298682284040996,
       "volume": 400700,
       "isMarketOpen": false,
-      "updatedAt": 1797509282135,
+      "updatedAt": 1797543544283,
       "error": null
     },
     "2269": {
@@ -37,7 +37,7 @@
       "percentChange": -1.4157818030397669,
       "volume": 1100600,
       "isMarketOpen": false,
-      "updatedAt": 1797509282104,
+      "updatedAt": 1797543544292,
       "error": null
     },
     "2413": {
@@ -50,7 +50,7 @@
       "percentChange": 1.107011070110701,
       "volume": 2155800,
       "isMarketOpen": false,
-      "updatedAt": 1797509281697,
+      "updatedAt": 1797543543869,
       "error": null
     },
     "2768": {
@@ -63,7 +63,7 @@
       "percentChange": -1.02880658436214,
       "volume": 670200,
       "isMarketOpen": false,
-      "updatedAt": 1797509282104,
+      "updatedAt": 1797543544295,
       "error": null
     },
     "2802": {
@@ -76,7 +76,7 @@
       "percentChange": 1.7814155031295138,
       "volume": 2916000,
       "isMarketOpen": false,
-      "updatedAt": 1797509279726,
+      "updatedAt": 1797543541403,
       "error": null
     },
     "2871": {
@@ -89,7 +89,7 @@
       "percentChange": 0.23494233233660827,
       "volume": 918300,
       "isMarketOpen": false,
-      "updatedAt": 1797509282545,
+      "updatedAt": 1797543544740,
       "error": null
     },
     "2914": {
@@ -102,7 +102,7 @@
       "percentChange": -2.0542317173377156,
       "volume": 4178200,
       "isMarketOpen": false,
-      "updatedAt": 1797509278144,
+      "updatedAt": 1797543539500,
       "error": null
     },
     "3038": {
@@ -115,7 +115,7 @@
       "percentChange": -0.7113640405477504,
       "volume": 2037200,
       "isMarketOpen": false,
-      "updatedAt": 1797509282104,
+      "updatedAt": 1797543544282,
       "error": null
     },
     "3092": {
@@ -128,7 +128,7 @@
       "percentChange": -0.5080440304826418,
       "volume": 2095600,
       "isMarketOpen": false,
-      "updatedAt": 1797509281705,
+      "updatedAt": 1797543543771,
       "error": null
     },
     "3099": {
@@ -141,7 +141,7 @@
       "percentChange": -6.963631237665632,
       "volume": 5317000,
       "isMarketOpen": false,
-      "updatedAt": 1797509282909,
+      "updatedAt": 1797543545294,
       "error": null
     },
     "3382": {
@@ -154,7 +154,7 @@
       "percentChange": -1.4532243415077202,
       "volume": 6756900,
       "isMarketOpen": false,
-      "updatedAt": 1797509277744,
+      "updatedAt": 1797543539023,
       "error": null
     },
     "4063": {
@@ -167,7 +167,7 @@
       "percentChange": 2.250274423710209,
       "volume": 6587400,
       "isMarketOpen": false,
-      "updatedAt": 1797509275788,
+      "updatedAt": 1797543536759,
       "error": null
     },
     "4188": {
@@ -180,7 +180,7 @@
       "percentChange": 4.158512720156556,
       "volume": 3838200,
       "isMarketOpen": false,
-      "updatedAt": 1797509282504,
+      "updatedAt": 1797543544738,
       "error": null
     },
     "4307": {
@@ -193,7 +193,7 @@
       "percentChange": -0.2920317062995411,
       "volume": 1924200,
       "isMarketOpen": false,
-      "updatedAt": 1797509280478,
+      "updatedAt": 1797543542454,
       "error": null
     },
     "4324": {
@@ -206,7 +206,7 @@
       "percentChange": -1.860864586315488,
       "volume": 902800,
       "isMarketOpen": false,
-      "updatedAt": 1797509280105,
+      "updatedAt": 1797543541955,
       "error": null
     },
     "4452": {
@@ -219,7 +219,7 @@
       "percentChange": -1.5417971573114913,
       "volume": 2416100,
       "isMarketOpen": false,
-      "updatedAt": 1797509278152,
+      "updatedAt": 1797543539471,
       "error": null
     },
     "4502": {
@@ -232,7 +232,7 @@
       "percentChange": -4.2523232892143055,
       "volume": 7871600,
       "isMarketOpen": false,
-      "updatedAt": 1797509275804,
+      "updatedAt": 1797543536758,
       "error": null
     },
     "4543": {
@@ -245,7 +245,7 @@
       "percentChange": 3.2460945425035503,
       "volume": 3399900,
       "isMarketOpen": false,
-      "updatedAt": 1797509278150,
+      "updatedAt": 1797543539479,
       "error": null
     },
     "4568": {
@@ -258,7 +258,7 @@
       "percentChange": -1.8493150684931507,
       "volume": 5389100,
       "isMarketOpen": false,
-      "updatedAt": 1797509276184,
+      "updatedAt": 1797543537218,
       "error": null
     },
     "4661": {
@@ -271,7 +271,7 @@
       "percentChange": -4.98220640569395,
       "volume": 4626300,
       "isMarketOpen": false,
-      "updatedAt": 1797509279718,
+      "updatedAt": 1797543541405,
       "error": null
     },
     "4755": {
@@ -284,7 +284,7 @@
       "percentChange": 3.397795047894464,
       "volume": 12881900,
       "isMarketOpen": false,
-      "updatedAt": 1797509281701,
+      "updatedAt": 1797543543774,
       "error": null
     },
     "4768": {
@@ -297,7 +297,7 @@
       "percentChange": -0.5847953216374269,
       "volume": 1963300,
       "isMarketOpen": false,
-      "updatedAt": 1797509281739,
+      "updatedAt": 1797543543761,
       "error": null
     },
     "4901": {
@@ -310,7 +310,7 @@
       "percentChange": 3.0524393425515264,
       "volume": 3958800,
       "isMarketOpen": false,
-      "updatedAt": 1797509278153,
+      "updatedAt": 1797543539491,
       "error": null
     },
     "5020": {
@@ -323,7 +323,7 @@
       "percentChange": -1.2037833190025795,
       "volume": 7988200,
       "isMarketOpen": false,
-      "updatedAt": 1797509279285,
+      "updatedAt": 1797543540897,
       "error": null
     },
     "5108": {
@@ -336,7 +336,7 @@
       "percentChange": -0.4878048780487805,
       "volume": 3358100,
       "isMarketOpen": false,
-      "updatedAt": 1797509278529,
+      "updatedAt": 1797543539983,
       "error": null
     },
     "5401": {
@@ -349,7 +349,7 @@
       "percentChange": -0.40298507462687244,
       "volume": 19284600,
       "isMarketOpen": false,
-      "updatedAt": 1797509278547,
+      "updatedAt": 1797543539984,
       "error": null
     },
     "5938": {
@@ -362,7 +362,7 @@
       "percentChange": -1.198681450404555,
       "volume": 1922800,
       "isMarketOpen": false,
-      "updatedAt": 1797509280868,
+      "updatedAt": 1797543542889,
       "error": null
     },
     "6098": {
@@ -375,7 +375,7 @@
       "percentChange": 5.845771144278607,
       "volume": 2809300,
       "isMarketOpen": false,
-      "updatedAt": 1797509275771,
+      "updatedAt": 1797543536747,
       "error": null
     },
     "6273": {
@@ -388,7 +388,7 @@
       "percentChange": 7.479728611616747,
       "volume": 222300,
       "isMarketOpen": false,
-      "updatedAt": 1797509278547,
+      "updatedAt": 1797543539981,
       "error": null
     },
     "6367": {
@@ -401,7 +401,7 @@
       "percentChange": -0.472204335694355,
       "volume": 721900,
       "isMarketOpen": false,
-      "updatedAt": 1797509278521,
+      "updatedAt": 1797543540047,
       "error": null
     },
     "6479": {
@@ -414,7 +414,7 @@
       "percentChange": 16.791630340017434,
       "volume": 5027800,
       "isMarketOpen": false,
-      "updatedAt": 1797509281236,
+      "updatedAt": 1797543543330,
       "error": null
     },
     "6501": {
@@ -427,7 +427,7 @@
       "percentChange": 5.522050508857896,
       "volume": 9265100,
       "isMarketOpen": false,
-      "updatedAt": 1797509276191,
+      "updatedAt": 1797543537191,
       "error": null
     },
     "6503": {
@@ -440,7 +440,7 @@
       "percentChange": 4.371700105596621,
       "volume": 5070100,
       "isMarketOpen": false,
-      "updatedAt": 1797509276179,
+      "updatedAt": 1797543537184,
       "error": null
     },
     "6526": {
@@ -453,7 +453,7 @@
       "percentChange": 11.648153707595316,
       "volume": 4613300,
       "isMarketOpen": false,
-      "updatedAt": 1797509280091,
+      "updatedAt": 1797543541866,
       "error": null
     },
     "6586": {
@@ -466,7 +466,7 @@
       "percentChange": 0.463768115942029,
       "volume": 760200,
       "isMarketOpen": false,
-      "updatedAt": 1797509281706,
+      "updatedAt": 1797543543776,
       "error": null
     },
     "6594": {
@@ -479,7 +479,7 @@
       "percentChange": 17.449275362318843,
       "volume": 10451700,
       "isMarketOpen": false,
-      "updatedAt": 1797509276564,
+      "updatedAt": 1797543537640,
       "error": null
     },
     "6645": {
@@ -492,7 +492,7 @@
       "percentChange": 4.870401337792642,
       "volume": 797300,
       "isMarketOpen": false,
-      "updatedAt": 1797509279688,
+      "updatedAt": 1797543541454,
       "error": null
     },
     "6702": {
@@ -505,7 +505,7 @@
       "percentChange": -1.6687737041719342,
       "volume": 7057300,
       "isMarketOpen": false,
-      "updatedAt": 1797509276566,
+      "updatedAt": 1797543537660,
       "error": null
     },
     "6723": {
@@ -518,7 +518,7 @@
       "percentChange": 9.568018188707844,
       "volume": 11586900,
       "isMarketOpen": false,
-      "updatedAt": 1797509276959,
+      "updatedAt": 1797543538168,
       "error": null
     },
     "6724": {
@@ -531,7 +531,7 @@
       "percentChange": 3.6435077692445077,
       "volume": 1677700,
       "isMarketOpen": false,
-      "updatedAt": 1797509280845,
+      "updatedAt": 1797543542876,
       "error": null
     },
     "6752": {
@@ -544,7 +544,7 @@
       "percentChange": 1.2875536480686696,
       "volume": 9814500,
       "isMarketOpen": false,
-      "updatedAt": 1797509276594,
+      "updatedAt": 1797543537634,
       "error": null
     },
     "6758": {
@@ -557,7 +557,7 @@
       "percentChange": -0.8555365436323638,
       "volume": 13850500,
       "isMarketOpen": false,
-      "updatedAt": 1797509275034,
+      "updatedAt": 1797543535818,
       "error": null
     },
     "6770": {
@@ -570,7 +570,7 @@
       "percentChange": 0.989068193649141,
       "volume": 1255900,
       "isMarketOpen": false,
-      "updatedAt": 1797509280478,
+      "updatedAt": 1797543542373,
       "error": null
     },
     "6841": {
@@ -583,7 +583,7 @@
       "percentChange": 2.1473779385171787,
       "volume": 884000,
       "isMarketOpen": false,
-      "updatedAt": 1797509281334,
+      "updatedAt": 1797543543338,
       "error": null
     },
     "6857": {
@@ -596,7 +596,7 @@
       "percentChange": 9.431372549019608,
       "volume": 18749000,
       "isMarketOpen": false,
-      "updatedAt": 1797509276584,
+      "updatedAt": 1797543537640,
       "error": null
     },
     "6861": {
@@ -609,7 +609,7 @@
       "percentChange": 2.7891156462585034,
       "volume": 2178700,
       "isMarketOpen": false,
-      "updatedAt": 1797509275410,
+      "updatedAt": 1797543536314,
       "error": null
     },
     "6920": {
@@ -622,7 +622,7 @@
       "percentChange": 2.915291529152915,
       "volume": 6962100,
       "isMarketOpen": false,
-      "updatedAt": 1797509276967,
+      "updatedAt": 1797543538091,
       "error": null
     },
     "6963": {
@@ -635,7 +635,7 @@
       "percentChange": 5.978817902289033,
       "volume": 2917900,
       "isMarketOpen": false,
-      "updatedAt": 1797509281240,
+      "updatedAt": 1797543543337,
       "error": null
     },
     "6971": {
@@ -648,7 +648,7 @@
       "percentChange": 4.821206191069205,
       "volume": 3505300,
       "isMarketOpen": false,
-      "updatedAt": 1797509278525,
+      "updatedAt": 1797543539988,
       "error": null
     },
     "6976": {
@@ -661,7 +661,7 @@
       "percentChange": 10.622347949080622,
       "volume": 18578300,
       "isMarketOpen": false,
-      "updatedAt": 1797509281265,
+      "updatedAt": 1797543543346,
       "error": null
     },
     "6981": {
@@ -674,7 +674,7 @@
       "percentChange": 9.700176366843033,
       "volume": 15733800,
       "isMarketOpen": false,
-      "updatedAt": 1797509276565,
+      "updatedAt": 1797543537668,
       "error": null
     },
     "7011": {
@@ -687,7 +687,7 @@
       "percentChange": 2.386476632416308,
       "volume": 17885400,
       "isMarketOpen": false,
-      "updatedAt": 1797509276976,
+      "updatedAt": 1797543538176,
       "error": null
     },
     "7148": {
@@ -700,7 +700,7 @@
       "percentChange": -3.731343283582089,
       "volume": 573800,
       "isMarketOpen": false,
-      "updatedAt": 1797509282502,
+      "updatedAt": 1797543544729,
       "error": null
     },
     "7186": {
@@ -713,7 +713,7 @@
       "percentChange": -0.09881422924901186,
       "volume": 4564200,
       "isMarketOpen": false,
-      "updatedAt": 1797509280090,
+      "updatedAt": 1797543541870,
       "error": null
     },
     "7201": {
@@ -726,7 +726,7 @@
       "percentChange": -2.1105951878429714,
       "volume": 53435100,
       "isMarketOpen": false,
-      "updatedAt": 1797509276176,
+      "updatedAt": 1797543537200,
       "error": null
     },
     "7202": {
@@ -739,7 +739,7 @@
       "percentChange": -2.836034318398475,
       "volume": 2594300,
       "isMarketOpen": false,
-      "updatedAt": 1797509280856,
+      "updatedAt": 1797543542909,
       "error": null
     },
     "7203": {
@@ -752,7 +752,7 @@
       "percentChange": -2.734026745913819,
       "volume": 17128800,
       "isMarketOpen": false,
-      "updatedAt": 1797509275030,
+      "updatedAt": 1797543535835,
       "error": null
     },
     "7261": {
@@ -765,7 +765,7 @@
       "percentChange": -2.6260609086370397,
       "volume": 16313700,
       "isMarketOpen": false,
-      "updatedAt": 1797509281245,
+      "updatedAt": 1797543543342,
       "error": null
     },
     "7267": {
@@ -778,7 +778,7 @@
       "percentChange": -1.0833333333333335,
       "volume": 12394600,
       "isMarketOpen": false,
-      "updatedAt": 1797509276185,
+      "updatedAt": 1797543537190,
       "error": null
     },
     "7269": {
@@ -791,7 +791,7 @@
       "percentChange": -3.348058591025343,
       "volume": 8642700,
       "isMarketOpen": false,
-      "updatedAt": 1797509280104,
+      "updatedAt": 1797543541882,
       "error": null
     },
     "7270": {
@@ -804,7 +804,7 @@
       "percentChange": -2.8840921458371125,
       "volume": 3646700,
       "isMarketOpen": false,
-      "updatedAt": 1797509277353,
+      "updatedAt": 1797543538600,
       "error": null
     },
     "7283": {
@@ -817,7 +817,7 @@
       "percentChange": 0.43499275012083133,
       "volume": 98500,
       "isMarketOpen": false,
-      "updatedAt": 1797509280852,
+      "updatedAt": 1797543542888,
       "error": null
     },
     "7453": {
@@ -830,7 +830,7 @@
       "percentChange": -3.9810231023102314,
       "volume": 1969300,
       "isMarketOpen": false,
-      "updatedAt": 1797509282917,
+      "updatedAt": 1797543545241,
       "error": null
     },
     "7459": {
@@ -843,7 +843,7 @@
       "percentChange": -0.771128932757557,
       "volume": 456000,
       "isMarketOpen": false,
-      "updatedAt": 1797509282112,
+      "updatedAt": 1797543544317,
       "error": null
     },
     "7733": {
@@ -856,7 +856,7 @@
       "percentChange": 0.5867346938775511,
       "volume": 2801300,
       "isMarketOpen": false,
-      "updatedAt": 1797509279689,
+      "updatedAt": 1797543541406,
       "error": null
     },
     "7741": {
@@ -869,7 +869,7 @@
       "percentChange": 0.5888324873096447,
       "volume": 878000,
       "isMarketOpen": false,
-      "updatedAt": 1797509276963,
+      "updatedAt": 1797543538086,
       "error": null
     },
     "7751": {
@@ -882,7 +882,7 @@
       "percentChange": -1.3648400896312896,
       "volume": 2499500,
       "isMarketOpen": false,
-      "updatedAt": 1797509276962,
+      "updatedAt": 1797543538096,
       "error": null
     },
     "7832": {
@@ -895,7 +895,7 @@
       "percentChange": -1.1709932279909705,
       "volume": 2146200,
       "isMarketOpen": false,
-      "updatedAt": 1797509280473,
+      "updatedAt": 1797543542374,
       "error": null
     },
     "8001": {
@@ -908,7 +908,7 @@
       "percentChange": -1.3588772555134774,
       "volume": 10933300,
       "isMarketOpen": false,
-      "updatedAt": 1797509277348,
+      "updatedAt": 1797543538595,
       "error": null
     },
     "8002": {
@@ -921,7 +921,7 @@
       "percentChange": -2.112829448921804,
       "volume": 4444200,
       "isMarketOpen": false,
-      "updatedAt": 1797509277756,
+      "updatedAt": 1797543539033,
       "error": null
     },
     "8031": {
@@ -934,7 +934,7 @@
       "percentChange": -1.4291996481970097,
       "volume": 5291400,
       "isMarketOpen": false,
-      "updatedAt": 1797509277776,
+      "updatedAt": 1797543539028,
       "error": null
     },
     "8035": {
@@ -947,7 +947,7 @@
       "percentChange": 11.71346853874155,
       "volume": 17941600,
       "isMarketOpen": false,
-      "updatedAt": 1797509275794,
+      "updatedAt": 1797543536756,
       "error": null
     },
     "8053": {
@@ -960,7 +960,7 @@
       "percentChange": 1.8412698412698412,
       "volume": 10534000,
       "isMarketOpen": false,
-      "updatedAt": 1797509277748,
+      "updatedAt": 1797543539030,
       "error": null
     },
     "8058": {
@@ -973,7 +973,7 @@
       "percentChange": -4.641677995727326,
       "volume": 12051400,
       "isMarketOpen": false,
-      "updatedAt": 1797509277747,
+      "updatedAt": 1797543539054,
       "error": null
     },
     "8133": {
@@ -986,7 +986,7 @@
       "percentChange": -1.5492253873063468,
       "volume": 83000,
       "isMarketOpen": false,
-      "updatedAt": 1797509282514,
+      "updatedAt": 1797543544808,
       "error": null
     },
     "8252": {
@@ -999,7 +999,7 @@
       "percentChange": -0.07034822370735139,
       "volume": 966800,
       "isMarketOpen": false,
-      "updatedAt": 1797509282962,
+      "updatedAt": 1797543545240,
       "error": null
     },
     "8306": {
@@ -1012,7 +1012,7 @@
       "percentChange": -2.1739130434782608,
       "volume": 34520700,
       "isMarketOpen": false,
-      "updatedAt": 1797509275412,
+      "updatedAt": 1797543536306,
       "error": null
     },
     "8316": {
@@ -1025,7 +1025,7 @@
       "percentChange": -1.4552302687895908,
       "volume": 20614100,
       "isMarketOpen": false,
-      "updatedAt": 1797509275407,
+      "updatedAt": 1797543536317,
       "error": null
     },
     "8354": {
@@ -1038,7 +1038,7 @@
       "percentChange": 0.8630516202572871,
       "volume": 979500,
       "isMarketOpen": false,
-      "updatedAt": 1797509280092,
+      "updatedAt": 1797543541882,
       "error": null
     },
     "8411": {
@@ -1051,7 +1051,7 @@
       "percentChange": -1.7558187015108206,
       "volume": 8352100,
       "isMarketOpen": false,
-      "updatedAt": 1797509275406,
+      "updatedAt": 1797543536331,
       "error": null
     },
     "8591": {
@@ -1064,7 +1064,7 @@
       "percentChange": -0.15417228753131623,
       "volume": 3098700,
       "isMarketOpen": false,
-      "updatedAt": 1797509279297,
+      "updatedAt": 1797543540903,
       "error": null
     },
     "8604": {
@@ -1077,7 +1077,7 @@
       "percentChange": -0.14781966001478197,
       "volume": 10518900,
       "isMarketOpen": false,
-      "updatedAt": 1797509279710,
+      "updatedAt": 1797543541419,
       "error": null
     },
     "8725": {
@@ -1090,7 +1090,7 @@
       "percentChange": -5.24904214559387,
       "volume": 5341200,
       "isMarketOpen": false,
-      "updatedAt": 1797509278911,
+      "updatedAt": 1797543540467,
       "error": null
     },
     "8750": {
@@ -1103,7 +1103,7 @@
       "percentChange": -1.2117714945181766,
       "volume": 11745600,
       "isMarketOpen": false,
-      "updatedAt": 1797509279322,
+      "updatedAt": 1797543540894,
       "error": null
     },
     "8766": {
@@ -1116,7 +1116,7 @@
       "percentChange": -5.9801233721727165,
       "volume": 85956700,
       "isMarketOpen": false,
-      "updatedAt": 1797509278916,
+      "updatedAt": 1797543540463,
       "error": null
     },
     "8801": {
@@ -1129,7 +1129,7 @@
       "percentChange": -0.7096774193548387,
       "volume": 5544200,
       "isMarketOpen": false,
-      "updatedAt": 1797509278923,
+      "updatedAt": 1797543540475,
       "error": null
     },
     "8802": {
@@ -1142,7 +1142,7 @@
       "percentChange": 2.9375155588747823,
       "volume": 5074300,
       "isMarketOpen": false,
-      "updatedAt": 1797509278914,
+      "updatedAt": 1797543540475,
       "error": null
     },
     "8830": {
@@ -1155,7 +1155,7 @@
       "percentChange": 1.2157195363302233,
       "volume": 2239300,
       "isMarketOpen": false,
-      "updatedAt": 1797509278919,
+      "updatedAt": 1797543540474,
       "error": null
     },
     "9020": {
@@ -1168,7 +1168,7 @@
       "percentChange": -1.564828614008942,
       "volume": 2535100,
       "isMarketOpen": false,
-      "updatedAt": 1797509277374,
+      "updatedAt": 1797543538595,
       "error": null
     },
     "9022": {
@@ -1181,7 +1181,7 @@
       "percentChange": -0.776255707762557,
       "volume": 2659800,
       "isMarketOpen": false,
-      "updatedAt": 1797509277350,
+      "updatedAt": 1797543538609,
       "error": null
     },
     "9202": {
@@ -1194,7 +1194,7 @@
       "percentChange": 2.383053839364519,
       "volume": 2954400,
       "isMarketOpen": false,
-      "updatedAt": 1797509277350,
+      "updatedAt": 1797543538600,
       "error": null
     },
     "9432": {
@@ -1207,7 +1207,7 @@
       "percentChange": -1.47979510529311,
       "volume": 158915600,
       "isMarketOpen": false,
-      "updatedAt": 1797509275032,
+      "updatedAt": 1797543535894,
       "error": null
     },
     "9433": {
@@ -1220,7 +1220,7 @@
       "percentChange": -1.1532413070068146,
       "volume": 7805600,
       "isMarketOpen": false,
-      "updatedAt": 1797509275033,
+      "updatedAt": 1797543535820,
       "error": null
     },
     "9434": {
@@ -1233,7 +1233,7 @@
       "percentChange": -0.2861815208503633,
       "volume": 61477100,
       "isMarketOpen": false,
-      "updatedAt": 1797509275398,
+      "updatedAt": 1797543536314,
       "error": null
     },
     "9501": {
@@ -1246,7 +1246,7 @@
       "percentChange": 19.011499877660874,
       "volume": 38606800,
       "isMarketOpen": false,
-      "updatedAt": 1797509279288,
+      "updatedAt": 1797543540982,
       "error": null
     },
     "9602": {
@@ -1259,7 +1259,7 @@
       "percentChange": -1.1936339522546418,
       "volume": 3005500,
       "isMarketOpen": false,
-      "updatedAt": 1797509282530,
+      "updatedAt": 1797543544733,
       "error": null
     },
     "9684": {
@@ -1272,7 +1272,7 @@
       "percentChange": -3.552883301448483,
       "volume": 959300,
       "isMarketOpen": false,
-      "updatedAt": 1797509280847,
+      "updatedAt": 1797543542878,
       "error": null
     },
     "9697": {
@@ -1285,7 +1285,7 @@
       "percentChange": -3.0816640986132513,
       "volume": 1425200,
       "isMarketOpen": false,
-      "updatedAt": 1797509280473,
+      "updatedAt": 1797543542383,
       "error": null
     },
     "9766": {
@@ -1298,7 +1298,7 @@
       "percentChange": -4.776869893148962,
       "volume": 695200,
       "isMarketOpen": false,
-      "updatedAt": 1797509280480,
+      "updatedAt": 1797543542371,
       "error": null
     },
     "9831": {
@@ -1311,7 +1311,7 @@
       "percentChange": -0.3108560497369707,
       "volume": 2747700,
       "isMarketOpen": false,
-      "updatedAt": 1797509282913,
+      "updatedAt": 1797543545242,
       "error": null
     },
     "9843": {
@@ -1324,7 +1324,7 @@
       "percentChange": -4.169046259280411,
       "volume": 1501700,
       "isMarketOpen": false,
-      "updatedAt": 1797509278147,
+      "updatedAt": 1797543539558,
       "error": null
     },
     "9983": {
@@ -1337,7 +1337,7 @@
       "percentChange": 0.7174172977281785,
       "volume": 744900,
       "isMarketOpen": false,
-      "updatedAt": 1797509275786,
+      "updatedAt": 1797543536764,
       "error": null
     },
     "9984": {
@@ -1350,7 +1350,7 @@
       "percentChange": 26.250753465943337,
       "volume": 117802400,
       "isMarketOpen": false,
-      "updatedAt": 1797509275035,
+      "updatedAt": 1797543535833,
       "error": null
     }
   }
